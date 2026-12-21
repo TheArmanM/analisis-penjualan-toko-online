@@ -42,3 +42,10 @@ Lulusan S1 Teknik Informatika Universitas Muhammadiyah Purwokerto (Februari 2026
 
 - LinkedIn: https://www.linkedin.com/in/zakaria-dwi-arman-maulana-5229a82ba/
 - GitHub: https://github.com/TheArmanM
+
+
+## Dashboard Power BI
+
+Dashboard yang sama juga dibuat di Power BI dari data bersih 48 baris, dengan angka yang cocok dengan laporan: total pendapatan Rp20,1 juta, 156 unit, Earbuds teratas, puncak 7 Desember.
+
+![Dashboard Power BI](dashboard-powerbi.png)
